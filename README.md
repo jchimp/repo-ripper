@@ -8,6 +8,16 @@ status, and optional Telegram notifications.
 The UI also has a read-only browser for the mirrored code, the history and the
 captured pull requests and issues. See [Browse](#browse).
 
+![Dashboard, dark theme](docs/screenshots/dashboard-dark.png)
+
+## Screenshots
+
+![Repositories page, dark theme](docs/screenshots/repositories-dark.png)
+
+More screenshots, in the dark and the light theme, are in
+[docs/screenshots](docs/screenshots): Dashboard, Repositories, Storage, the
+code browser and the pull request list.
+
 ## Stack
 
 FastAPI · APScheduler · SQLite · Jinja2 · HTMX (vendored) · Docker.
