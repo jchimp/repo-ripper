@@ -8,6 +8,10 @@ the version. Each line names the pull request (PR) that made the change.
 
 ## Unreleased
 
+- **Screenshots in the README**: the Dashboard at the top and the
+  Repositories page in a new "Screenshots" section. Ten screenshots (five
+  pages, dark and light theme) are in `docs/screenshots/`.
+
 ## 0.3.0 (2026-11-27)
 
 The UI work: GitHub-style theme, Jobs page, tabs on the Repositories and

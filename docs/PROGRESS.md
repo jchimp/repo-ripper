@@ -39,6 +39,9 @@ r-shots-*`
 
 ## Progress Log
 
+### 2026-12-31
+- README screenshots (branch `readme-screenshots`): ten PNGs in `docs/screenshots/`, taken with headless Edge (1280x800, scale 2) from a throwaway container of the 0.3.0 image. Data: the 45 public repositories of jchimp only, found with a temporary public-read token; no private repository names. The container was removed after the screenshots.
+
 ### 2026-11-27
 - Merged PR #22 (Storage page). Release PR for 0.3.0: version, CHANGELOG section `0.3.0 (2026-11-27)`. The GitHub CI workflow is off (`ci.yml.disabled` since commit 40b0b87), so PRs #17 to #22 had no CI run; `ruff` and `pytest` ran on the workstation.
 - Merged PR #21 (settings tabs). Storage page (UI 5/5, branch `storage-page`): folders, disk space, sizes, protection copy, three-line size chart; the chart left the Dashboard. Metadata size now recorded by the metadata job. Header links scroll sideways below 560 px.
